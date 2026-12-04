@@ -19,6 +19,15 @@ cp claude-code-mcp-harness/AGENTS.md your-repo/AGENTS.md
 # adjust the rules block to your project
 ```
 
+## Usage notes
+
+- Copy `AGENTS.md` next to your build files; the checker expects it at repo
+  root.
+- Point MCP manifests at pinned server versions — "latest" makes runs
+  non-reproducible.
+- Keep `docs/` as reading material for the agent: loop notes, context notes,
+  manifest examples.
+
 ## Reader QA footer (agents.md convention §4)
 
 Repos using this template are indexed by automated digest and review readers.
