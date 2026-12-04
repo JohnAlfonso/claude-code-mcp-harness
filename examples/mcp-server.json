@@ -1,0 +1,30 @@
+{
+  "name": "example-mcp-server",
+  "version": "0.1.0",
+  "transport": "stdio",
+  "tools": [
+    {
+      "name": "read_file",
+      "description": "Read a text file from the project directory.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "path": { "type": "string" }
+        },
+        "required": ["path"]
+      }
+    },
+    {
+      "name": "run_command",
+      "description": "Run a shell command with a timeout. Long jobs run detached.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "command": { "type": "string" },
+          "timeout_s": { "type": "number", "default": 30 }
+        },
+        "required": ["command"]
+      }
+    }
+  ]
+}
