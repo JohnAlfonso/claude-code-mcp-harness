@@ -9,6 +9,7 @@ agentic coding setups.
 - `AGENTS.md` — project convention file template (agents.md spec)
 - `examples/mcp-server.json` — MCP server manifest example
 - `docs/harness-loop.md` — agent loop / context-management notes
+- `docs/context-management.md` — field notes on context budgeting (new)
 
 ## Quick start
 
